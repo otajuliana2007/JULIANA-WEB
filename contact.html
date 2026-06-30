@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JULIY_WEB</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/
+    font-awesome/7.2.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="main">
+        <div class="logo">
+            <span class="char1">W</span><br>
+            <span class="char2">J</span>
+        </div>
+        
+        <nav>
+            <a href="INDEX.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="service.html">Service</a>
+            <a href="contact.html">Contact</a>
+
+        </nav>
+        <div class="contentSection">
+            <h1 class="heading">Contact Me</h1>
+            <div class="contactContainer">
+                <div class="con_speech">
+                    <p class="chat_text">
+                        " I'm just a message away.Whether you need a website ,
+                        a colllaborator or just want to hi -let's create something meaningful.
+                        I will reply within 24h."
+                    </p> 
+                    <span>
+                        <i class="fa-solid fa-phone"></i>Call: +2347047455677 <br>
+                        OR<br> Chat_me: 07047455677
+                    </span>
+                </div>
+                <form id="myForm">
+                    <h2>Send a message</h2>
+                    <input class="inputbox" id="username" type="text" name="username" 
+                    placeholder="Enter your name" required>
+                    <div class="error" id="nameError"></div>
+                    
+                    <input class="inputbox" id="phoneNo" type="tel" name="phone_number" 
+                    placeholder="Enter phone_number" required>
+                    <div class="error" id="phoneError"></div>
+
+                    <input class="inputbox"  id="email" type="email" name="email" 
+                    placeholder="Enter your email" required>
+                    <div class="error" id="emailError"></div>
+
+                    <textarea class="largebox"   id="message" name="message" 
+                    placeholder="Message here....."  rows="4" required></textarea>
+                    <div class="error" id="messageError"></div>
+
+
+                    <button class="sendbtn" type="submit">Send
+                        <i class="fa-solid fa-paper-plane"></i></button>
+
+                </form>
+
+            </div>
+        </div>
+    </div>
+    <script  src="script.js" defer></script>
+</body>
+<footer> &copy; JULIY_WEB, 2026.All right reserved</footer>
+</html>
+
+
+
